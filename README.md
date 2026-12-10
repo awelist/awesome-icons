@@ -41,6 +41,7 @@ Icons are essential for intuitive design and user interfaces. This list covers b
 - [Iconshock](https://www.iconshock.com/) – High-quality icon sets with multiple styles.
 - [Icons8](https://icons8.com/icons) – Free and premium icons with a robust search and editing UI.
 - [Woopicx](https://woopicx.com/collection/basic3d) – Premium collection of 3D icons with transparent PNG assets and animated variants.
+- [Glibiq](https://glibiq.com/) – 78,000+ icons in 23 matching styles, with a free Stroke Rounded set of 3,441 SVGs on [GitHub](https://github.com/oyasimuiux/glibiq-community).
 
 ## Open Source Icon Libraries
 
