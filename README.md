@@ -48,6 +48,7 @@ Icons are essential for intuitive design and user interfaces. This list covers b
 - [Simple Icons](https://simpleicons.org/) – Icons for popular brands.
 - [Eva Icons](https://akveo.github.io/eva-icons/) – A set of beautiful, customizable icons.
 - [Zondicons](http://www.zondicons.com/) – A set of free premium-quality icons.
+- [MORE Icons](https://moreicons.vercel.app) – 1,338 free MIT SVG icons in Outline and Solid, with optional paid styles.
 
 ## Icon Tools & Generators
 
