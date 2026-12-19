@@ -33,6 +33,7 @@ Icons are essential for intuitive design and user interfaces. This list covers b
 - [Bootstrap Icons](https://icons.getbootstrap.com/) – Official Bootstrap icon library.
 - [Boxicons](https://boxicons.com/) – Carefully crafted open-source icons.
 - [Material Icons](https://fonts.google.com/icons) – Google's Material Design icons.
+- [Minimal UI Icons Starter](https://github.com/pixelnotestudio/minimal-ui-icons-starter) – Free 16-icon starter set of hand-drawn UI line icons (24×24 SVG with currentColor, PNG in dark and white at 64–512 px, MIT licensed).
 
 ## Premium Icon Packs
 
